@@ -37,6 +37,21 @@ Set `NUXT_PREPR_ENV=preview` to show the Prepr preview toolbar (and let query pa
 
 > `typescript` is pinned to `^6` because `vue-tsc` doesn't yet support TypeScript 7 — bumping it without also bumping `vue-tsc` will break `npm run typecheck`.
 
+## Live preview
+
+With `NUXT_PREPR_ENV=preview`, the page also shows what an editor types in Prepr's side-by-side preview before they save. After a save, the page reloads with the stored content. To try it:
+
+1. In Prepr, go to **Settings → Access tokens**, open the **GraphQL Preview** token and check **Enable edit mode**.
+2. Set the environment's preview URL to a deployment of this starter that uses that token, runs with `NUXT_PREPR_ENV=preview` and is served over HTTPS.
+3. Open a page in Prepr with its side-by-side preview and type in a field.
+
+How it's wired:
+
+- `app/pages/[...slug].vue` runs the page query result through `useNormalizedQuery` from `@preprio/toolkit/nuxt/live`, with `enabled` set to the preview flag from `app/composables/usePreprPreview.ts`.
+- `codegen.ts` adds the toolkit's `preprIds` document transform, which selects `_id` on every model and component in the generated queries. Live preview finds content by that `_id`.
+
+If you add a `Content-Security-Policy` header, list your Prepr environment in `frame-ancestors` so Prepr can show the site in its preview. See the [Prepr Toolkit live preview guide](https://github.com/preprio/prepr-toolkit/blob/main/packages/toolkit/docs/live-preview.md) for details.
+
 ## Development Server
 
 Start the development server on http://localhost:3000

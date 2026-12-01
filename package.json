@@ -17,7 +17,7 @@
   "dependencies": {
     "@graphql-typed-document-node/core": "^3.2.0",
     "@nuxt/fonts": "^0.14.0",
-    "@preprio/toolkit": "^0.4.3",
+    "@preprio/toolkit": "^1.0.0",
     "@tailwindcss/vite": "^4.3.5",
     "graphql": "^17.1.0",
     "nuxt": "^4.6.4",
