@@ -1,9 +1,9 @@
 /* eslint-disable */
+import type { TypedDocumentNode as DocumentNode } from '@graphql-typed-document-node/core';
 /** Internal type. DO NOT USE DIRECTLY. */
 type Exact<T extends { [key: string]: unknown }> = { [K in keyof T]: T[K] };
 /** Internal type. DO NOT USE DIRECTLY. */
 export type Incremental<T> = T | { [P in keyof T]?: P extends ' $fragmentName' | '__typename' ? T[P] : never };
-import type { TypedDocumentNode as DocumentNode } from '@graphql-typed-document-node/core';
 /** ButtonType. */
 export type ButtonType =
   /** Link */
@@ -20,23 +20,11 @@ export type ImagePosition =
   /** Right */
   | 'RIGHT';
 
-export type ButtonFragment = { _id: string, button_type: ButtonType | null, text: string | null, external_url: string | null, link:
-    | { _id: string, _slug: string | null }
-    | { _id: string, _slug: string | null }
-    | { _id: string, _slug: string | null }
-   | null };
+export type ButtonFragment = { _id: string, button_type: ButtonType | null, text: string | null, external_url: string | null, link: { _id: string, _slug: string | null } | null };
 
-export type FeatureFragment = { _id: string, heading: string | null, sub_heading: string | null, image_position: ImagePosition | null, button: { _id: string, button_type: ButtonType | null, text: string | null, external_url: string | null, link:
-      | { _id: string, _slug: string | null }
-      | { _id: string, _slug: string | null }
-      | { _id: string, _slug: string | null }
-     | null } | null, _context: { variant_key: string | null } | null, image: { _id: string, url: string | null } | null };
+export type FeatureFragment = { _id: string, heading: string | null, sub_heading: string | null, image_position: ImagePosition | null, button: { _id: string, button_type: ButtonType | null, text: string | null, external_url: string | null, link: { _id: string, _slug: string | null } | null } | null, _context: { variant_key: string | null } | null, image: { _id: string, url: string | null } | null };
 
-export type HeroFragment = { _id: string, sub_heading: string | null, heading: string | null, image: { _id: string, url: string | null, height: number | null, width: number | null } | null, _context: { variant_key: string | null } | null, buttons: Array<{ _id: string, button_type: ButtonType | null, text: string | null, external_url: string | null, link:
-      | { _id: string, _slug: string | null }
-      | { _id: string, _slug: string | null }
-      | { _id: string, _slug: string | null }
-     | null }> };
+export type HeroFragment = { _id: string, sub_heading: string | null, heading: string | null, image: { _id: string, url: string | null, height: number | null, width: number | null } | null, _context: { variant_key: string | null } | null, buttons: Array<{ _id: string, button_type: ButtonType | null, text: string | null, external_url: string | null, link: { _id: string, _slug: string | null } | null }> };
 
 export type GetPageBySlugQueryVariables = Exact<{
   slug?: string | null | undefined;
@@ -49,16 +37,8 @@ export type GetPageBySlugQuery = { Page: { title: string | null, _id: string, co
       | { __typename: 'Contact' }
       | { __typename: 'Content' }
       | { __typename: 'FAQ' }
-      | { __typename: 'Feature', _id: string, heading: string | null, sub_heading: string | null, image_position: ImagePosition | null, button: { _id: string, button_type: ButtonType | null, text: string | null, external_url: string | null, link:
-            | { _id: string, _slug: string | null }
-            | { _id: string, _slug: string | null }
-            | { _id: string, _slug: string | null }
-           | null } | null, _context: { variant_key: string | null } | null, image: { _id: string, url: string | null } | null }
-      | { __typename: 'Hero', _id: string, sub_heading: string | null, heading: string | null, image: { _id: string, url: string | null, height: number | null, width: number | null } | null, _context: { variant_key: string | null } | null, buttons: Array<{ _id: string, button_type: ButtonType | null, text: string | null, external_url: string | null, link:
-            | { _id: string, _slug: string | null }
-            | { _id: string, _slug: string | null }
-            | { _id: string, _slug: string | null }
-           | null }> }
+      | { __typename: 'Feature', _id: string, heading: string | null, sub_heading: string | null, image_position: ImagePosition | null, button: { _id: string, button_type: ButtonType | null, text: string | null, external_url: string | null, link: { _id: string, _slug: string | null } | null } | null, _context: { variant_key: string | null } | null, image: { _id: string, url: string | null } | null }
+      | { __typename: 'Hero', _id: string, sub_heading: string | null, heading: string | null, image: { _id: string, url: string | null, height: number | null, width: number | null } | null, _context: { variant_key: string | null } | null, buttons: Array<{ _id: string, button_type: ButtonType | null, text: string | null, external_url: string | null, link: { _id: string, _slug: string | null } | null }> }
       | { __typename: 'Static' }
     > } | null };
 
