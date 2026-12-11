@@ -31,7 +31,7 @@
     "@graphql-codegen/introspection": "^7.0.0",
     "dotenv": "^18.0.10",
     "typescript": "^6.0.3",
-    "vue-tsc": "^3.3.14"
+    "vue-tsc": "^3.4.0"
   },
   "packageManager": "pnpm@10.5.2",
   "pnpm": {
