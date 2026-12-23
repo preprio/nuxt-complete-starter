@@ -20,7 +20,7 @@
     "@preprio/toolkit": "^1.0.3",
     "@tailwindcss/vite": "^4.3.5",
     "graphql": "^17.1.0",
-    "nuxt": "^4.6.4",
+    "nuxt": "^4.7.1",
     "tailwindcss": "^4.3.5",
     "vue": "^3.5.48",
     "vue-router": "^5.7.6"
