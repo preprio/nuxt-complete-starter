@@ -19,7 +19,7 @@
     "@nuxt/fonts": "^1.2.2",
     "@preprio/toolkit": "^1.0.4",
     "@tailwindcss/vite": "^4.3.5",
-    "graphql": "^17.1.0",
+    "graphql": "^17.2.0",
     "nuxt": "^4.7.1",
     "tailwindcss": "^4.3.5",
     "vue": "^3.5.48",
