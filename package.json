@@ -26,7 +26,7 @@
     "vue-router": "^5.7.7"
   },
   "devDependencies": {
-    "@graphql-codegen/cli": "^8.0.0",
+    "@graphql-codegen/cli": "^8.0.1",
     "@graphql-codegen/client-preset": "^7.0.1",
     "@graphql-codegen/introspection": "^7.0.0",
     "dotenv": "^18.0.10",
